@@ -1,0 +1,12 @@
+{
+  "name": "appleslides-replica",
+  "version": "1.0.0",
+  "private": true,
+  "description": "1:1 static replica of appleslides.com",
+  "scripts": {
+    "build:css": "tailwindcss -c tailwind.config.js -i src/input.css -o css/style.css --minify --no-autoprefixer"
+  },
+  "devDependencies": {
+    "tailwindcss": "3.4.10"
+  }
+}
